@@ -10,6 +10,23 @@
   object-fit: cover;
 }
 
+/* 404 页面返回首页按钮 */
+.error-content .error-info #error-home-btn {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 8px 24px;
+  border-radius: 999px;
+  color: #fff;
+  background: #4a9ff5;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.error-content .error-info #error-home-btn:hover {
+  background: #2f7fd8;
+  transform: translateY(-2px);
+}
+
 /* 尊重系统的减少动态效果设置 */
 @media (prefers-reduced-motion: reduce) {
   *,
