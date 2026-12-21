@@ -1,0 +1,28 @@
+/* 清爽蓝白风格的自定义样式 */
+
+/* 暗色模式下压暗背景，避免浅色渐变发灰 */
+[data-theme="dark"] #web_bg::before {
+  background-color: rgba(10, 16, 26, 0.92);
+}
+
+/* 首页封面图保持统一比例 */
+.recent-post-item .post_cover img.post-bg {
+  object-fit: cover;
+}
+
+/* 尊重系统的减少动态效果设置 */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  #web_bg,
+  #web_bg::before {
+    animation: none !important;
+  }
+}
