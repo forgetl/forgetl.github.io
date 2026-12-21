@@ -1,0 +1,381 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>通过 Google Play 订阅 ChatGPT Plus：招行万事达卡绑定与安装账户避坑 | 风起微光里</title><meta name="author" content="MT"><meta name="copyright" content="MT"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="ffffff"><meta name="description" content="记录用招商银行万事达卡绑定 Google Play 并添加美国免税州付款资料，在手机 ChatGPT App 内订阅 Plus 的完整流程，重点说明 App 内购扣款账户取决于安装时的 Google 账户，而非当前 Play 商店登录的账户。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="通过 Google Play 订阅 ChatGPT Plus：招行万事达卡绑定与安装账户避坑">
+<meta property="og:url" content="https://forgetl.github.io/2026/12/21/%E9%80%9A%E8%BF%87-Google-Play-%E8%AE%A2%E9%98%85-ChatGPT-Plus%EF%BC%9A%E6%8B%9B%E8%A1%8C%E4%B8%87%E4%BA%8B%E8%BE%BE%E5%8D%A1%E7%BB%91%E5%AE%9A%E4%B8%8E%E5%AE%89%E8%A3%85%E8%B4%A6%E6%88%B7%E9%81%BF%E5%9D%91/index.html">
+<meta property="og:site_name" content="风起微光里">
+<meta property="og:description" content="记录用招商银行万事达卡绑定 Google Play 并添加美国免税州付款资料，在手机 ChatGPT App 内订阅 Plus 的完整流程，重点说明 App 内购扣款账户取决于安装时的 Google 账户，而非当前 Play 商店登录的账户。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://forgetl.github.io/images/myavator.jpg">
+<meta property="article:published_time" content="2026-12-21T08:43:29.000Z">
+<meta property="article:modified_time" content="2026-12-21T09:31:14.974Z">
+<meta property="article:author" content="MT">
+<meta property="article:tag" content="踩坑记录">
+<meta property="article:tag" content="Google Play">
+<meta property="article:tag" content="ChatGPT">
+<meta property="article:tag" content="GPT Plus">
+<meta property="article:tag" content="招商银行">
+<meta property="article:tag" content="万事达卡">
+<meta property="article:tag" content="订阅">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://forgetl.github.io/images/myavator.jpg"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "通过 Google Play 订阅 ChatGPT Plus：招行万事达卡绑定与安装账户避坑",
+  "url": "https://forgetl.github.io/2026/12/21/%E9%80%9A%E8%BF%87-Google-Play-%E8%AE%A2%E9%98%85-ChatGPT-Plus%EF%BC%9A%E6%8B%9B%E8%A1%8C%E4%B8%87%E4%BA%8B%E8%BE%BE%E5%8D%A1%E7%BB%91%E5%AE%9A%E4%B8%8E%E5%AE%89%E8%A3%85%E8%B4%A6%E6%88%B7%E9%81%BF%E5%9D%91/",
+  "image": "https://forgetl.github.io/images/myavator.jpg",
+  "datePublished": "2026-12-21T08:43:29.000Z",
+  "dateModified": "2026-12-21T09:31:14.974Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "MT",
+      "url": "https://forgetl.github.io"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/images/favicon.ico"><link rel="canonical" href="https://forgetl.github.io/2026/12/21/%E9%80%9A%E8%BF%87-Google-Play-%E8%AE%A2%E9%98%85-ChatGPT-Plus%EF%BC%9A%E6%8B%9B%E8%A1%8C%E4%B8%87%E4%BA%8B%E8%BE%BE%E5%8D%A1%E7%BB%91%E5%AE%9A%E4%B8%8E%E5%AE%89%E8%A3%85%E8%B4%A6%E6%88%B7%E9%81%BF%E5%9D%91/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/node-snackbar/dist/snackbar.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        if (!ttl) return
+        const expiry = Date.now() + ttl * 86400000
+        localStorage.setItem(key, JSON.stringify({ value, expiry }))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return undefined
+        const { value, expiry } = JSON.parse(itemStr)
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return value
+      }
+    }
+
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
+        script.onload = script.onreadystatechange = () => {
+          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        }
+        script.onerror = reject
+        document.head.appendChild(script)
+      }),
+      getCSS: (url, id) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onload = link.onreadystatechange = () => {
+          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
+        }
+        link.onerror = reject
+        document.head.appendChild(link)
+      }),
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', 'ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.json","preload":true,"top_n_per_article":1,"unescape":false,"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'fancybox',
+  Snackbar: {"chs_to_cht":"已切换为繁体中文","cht_to_chs":"已切换为简体中文","day_to_night":"已切换为深色模式","night_to_day":"已切换为浅色模式","bgLight":"#49b1f5","bgDark":"#1f1f1f","position":"bottom-left"},
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: true,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '通过 Google Play 订阅 ChatGPT Plus：招行万事达卡绑定与安装账户避坑',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><meta name="generator" content="Hexo 7.3.0"></head><body><div id="loading-box"><div class="loading-left-bg"></div><div class="loading-right-bg"></div><div class="spinner-box"><div class="configure-border-1"><div class="configure-core"></div></div><div class="configure-border-2"><div class="configure-core"></div></div><div class="loading-word">加载中...</div></div></div><script>(()=>{
+  const $loadingBox = document.getElementById('loading-box')
+  const $body = document.body
+  const preloader = {
+    endLoading: () => {
+      if ($loadingBox.classList.contains('loaded')) return
+      $body.style.overflow = ''
+      $loadingBox.classList.add('loaded')
+    },
+    initLoading: () => {
+      $body.style.overflow = 'hidden'
+      $loadingBox.classList.remove('loaded')
+    }
+  }
+
+  preloader.initLoading()
+
+  if (document.readyState === 'complete') {
+    preloader.endLoading()
+  } else {
+    window.addEventListener('load', preloader.endLoading)
+    document.addEventListener('DOMContentLoaded', preloader.endLoading)
+    // Add timeout protection: force end after 7 seconds
+    setTimeout(preloader.endLoading, 7000)
+  }
+
+  if (true) {
+    btf.addGlobalFn('pjaxSend', preloader.initLoading, 'preloader_init')
+    btf.addGlobalFn('pjaxComplete', preloader.endLoading, 'preloader_end')
+  }
+})()</script><div id="web_bg" style="background: linear-gradient(to right, #FFD1CA, #AFF2FA);"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/images/myavator.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">6</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">35</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">9</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 时间轴</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg fixed" id="page-header" style="background-image: url(/images/273723beafa13558594a61d4625dbed8e19d9d5c.jpg);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">风起微光里</span></a><a class="nav-page-title" href="/"><span class="site-name">通过 Google Play 订阅 ChatGPT Plus：招行万事达卡绑定与安装账户避坑</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 时间轴</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">通过 Google Play 订阅 ChatGPT Plus：招行万事达卡绑定与安装账户避坑</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-21T08:43:29.000Z" title="发表于 2026-12-21 16:43:29">2026-12-21</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-21T09:31:14.974Z" title="更新于 2026-12-21 17:31:14">2026-12-21</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E5%AE%9E%E7%94%A8%E6%95%99%E7%A8%8B/">实用教程</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E5%AE%9E%E7%94%A8%E6%95%99%E7%A8%8B/ChatGPT/">ChatGPT</a></span></div><div class="meta-secondline"></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><h1 id="通过-Google-Play-订阅-ChatGPT-Plus：招行万事达卡绑定与安装账户避坑"><a href="#通过-Google-Play-订阅-ChatGPT-Plus：招行万事达卡绑定与安装账户避坑" class="headerlink" title="通过 Google Play 订阅 ChatGPT Plus：招行万事达卡绑定与安装账户避坑"></a>通过 Google Play 订阅 ChatGPT Plus：招行万事达卡绑定与安装账户避坑</h1><p>电脑网页端订阅 ChatGPT Plus 需要境外银行卡或虚拟卡，对只有国内双币信用卡的人来说并不方便。相比之下，手机上通过 Google Play 内购（In-app Purchase）订阅，只要能绑上一张能走万事达通道的卡，就能用国内银行的信用卡付款。我手里正好有一张招商银行的万事达卡，就照着这个思路走了一遍，中间踩了一个很隐蔽的坑，记录下来供参考。</p>
+<hr>
+<h2 id="一、整体思路"><a href="#一、整体思路" class="headerlink" title="一、整体思路"></a>一、整体思路</h2><p>手机 ChatGPT App 里的 Plus 订阅走的是 <strong>Google Play 结算系统</strong>，流程大致是：</p>
+<ol>
+<li>准备一个 Google 账户（下文称为 <strong>B 账户</strong>），并把它的付款资料设置为美国；</li>
+<li>在 Google 付款中心绑定招商银行万事达卡；</li>
+<li><strong>⚠️ 关键步骤</strong>：用电脑浏览器登录 B 账户，在 Google Play 网页版把 ChatGPT 远程安装到手机上；</li>
+<li>打开手机上的 ChatGPT App，登录你的 OpenAI 账户，在 App 内点击升级并通过 Google Play 付款。</li>
+</ol>
+<p>其中第 3 步是整个流程里最容易做错的地方，后面会详细解释。</p>
+<blockquote>
+<p>补充一点：<strong>并不要求 Google 账户本身是「美区账号」</strong>。Google 账户并没有固定的区服属性，决定 Google Play 国家&#x2F;地区的是账户下<strong>付款资料</strong>所在的国家。只要付款资料设为美国，即使账号是平时一直在用的普通账户，也可以正常用美元结算和绑卡。</p>
+</blockquote>
+<hr>
+<h2 id="二、先理解那个坑：内购扣款认的是「安装账户」"><a href="#二、先理解那个坑：内购扣款认的是「安装账户」" class="headerlink" title="二、先理解那个坑：内购扣款认的是「安装账户」"></a>二、先理解那个坑：内购扣款认的是「安装账户」</h2><p>很多教程没说清楚这一点，导致绑了卡、开了美区账户却始终扣款失败，或者扣到了另一个账户上。</p>
+<blockquote>
+<p><strong>手机 ChatGPT App 里订阅 Plus 时，Google Play 使用的付款账户与你在 Play 商店里当前登录的账户无关，而是与「下载安装这个 App 时使用的 Google 账户」绑定。</strong></p>
+</blockquote>
+<p>举个具体的例子：</p>
+<ul>
+<li>手机 Play 商店里登录着 A 账户；</li>
+<li>你之前用 A 账户在手机 Play 里搜索并安装了 ChatGPT；</li>
+<li>后来你在 Play 里切换到了已经绑好招行卡的 B 账户，然后在 ChatGPT App 里点升级；</li>
+<li>结果弹出的 Google Play 结算窗口仍然是 A 账户，或者直接提示没有可用的付款方式。</li>
+</ul>
+<p>因为 Play 商店会记住「某个 App 是由哪个账户安装的」，内购时默认走这个安装账户。</p>
+<p><strong>正确做法</strong>：如果要使用 B 账户订阅，就必须在电脑浏览器上登录 B 账户，通过 Google Play 网页版把 ChatGPT <strong>远程安装</strong>到手机，而不是在手机 Play 商店里点安装。</p>
+<hr>
+<h2 id="三、准备工作"><a href="#三、准备工作" class="headerlink" title="三、准备工作"></a>三、准备工作</h2><ul>
+<li>一部已登录 Google 服务的 Android 手机；</li>
+<li>一个 Google 账户（B 账户），不需要专门注册美区账号，只要把付款资料设为美国即可；</li>
+<li>招商银行万事达卡（信用卡）；</li>
+<li>一个可用的美国账单地址（州选择免税州，见下文）。</li>
+</ul>
+<h3 id="1-招行卡的前置设置"><a href="#1-招行卡的前置设置" class="headerlink" title="1. 招行卡的前置设置"></a>1. 招行卡的前置设置</h3><p>在「掌上生活」App 里确认几项设置，否则绑卡或扣款时容易被拒：</p>
+<ul>
+<li><strong>境外线上支付 &#x2F; 网上支付开关</strong>：确认已开通，部分卡默认关闭；</li>
+<li><strong>交易限额</strong>：确认单笔和境外线上限额足够支付 $20；</li>
+<li><strong>预留手机号可用</strong>：首次绑卡或扣款时银行可能会发短信验证码，或触发 3DS 验证。</li>
+</ul>
+<h3 id="2-美国免税州的选择"><a href="#2-美国免税州的选择" class="headerlink" title="2. 美国免税州的选择"></a>2. 美国免税州的选择</h3><p>Google Play 美国区对数字商品会收取州销售税，不同州税率不同。美国有几个州<strong>没有州级销售税</strong>：</p>
+<ul>
+<li>Oregon（俄勒冈州）</li>
+<li>Delaware（特拉华州）</li>
+<li>Montana（蒙大拿州）</li>
+<li>New Hampshire（新罕布什尔州）</li>
+<li>Alaska（阿拉斯加州，部分地区有地方销售税）</li>
+</ul>
+<p>把付款资料中的州设为上述免税州，后续每月的订阅费用就不会额外叠加州税。注意 Google 仍可能根据当地法规收取其他费用，账单地址也请填写真实有效的地址。</p>
+<hr>
+<h2 id="四、绑定-Google-Play-与招商万事达卡"><a href="#四、绑定-Google-Play-与招商万事达卡" class="headerlink" title="四、绑定 Google Play 与招商万事达卡"></a>四、绑定 Google Play 与招商万事达卡</h2><p>在电脑浏览器上操作会更方便：</p>
+<ol>
+<li>打开 <a target="_blank" rel="noopener" href="https://pay.google.com/">Google 付款中心</a>，登录 <strong>B 账户</strong>；</li>
+<li>进入「付款方式」→「添加付款方式」→「添加信用卡或借记卡」；</li>
+<li>填写招行万事达卡信息：<ul>
+<li><strong>卡号</strong>：16 位卡号；</li>
+<li><strong>有效期</strong>：卡片正面 MM&#x2F;YY；</li>
+<li><strong>安全码 CVV</strong>：卡背面签名栏后 3 位；</li>
+<li><strong>持卡人姓名</strong>：按卡片上的拼音填写，如 <code>ZHANG SAN</code>；</li>
+<li><strong>账单地址</strong>：填写美国地址，州选择免税州，城市、邮编与街道保持对应；</li>
+</ul>
+</li>
+<li>保存后按提示完成验证（部分情况会跳到银行页面进行 3DS 验证，或收到招行短信验证码）；</li>
+<li>绑卡成功后，可以在「付款资料」里确认国家&#x2F;地区为美国、地址为免税州。</li>
+</ol>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/2026/12/21/%E9%80%9A%E8%BF%87-Google-Play-%E8%AE%A2%E9%98%85-ChatGPT-Plus%EF%BC%9A%E6%8B%9B%E8%A1%8C%E4%B8%87%E4%BA%8B%E8%BE%BE%E5%8D%A1%E7%BB%91%E5%AE%9A%E4%B8%8E%E5%AE%89%E8%A3%85%E8%B4%A6%E6%88%B7%E9%81%BF%E5%9D%91/%E4%BB%98%E6%AC%BE%E8%B5%84%E6%96%99-%E7%BE%8E%E5%9B%BD%E5%85%8D%E7%A8%8E%E5%B7%9E.png" alt="Google 付款中心付款资料设置：国家&#x2F;地区为美国，地址为俄勒冈州"></p>
+<blockquote>
+<p>提示：Google 绑卡时通常会有一笔小额预授权用于验证卡片，之后会自动撤销，并非真实扣费。</p>
+</blockquote>
+<h3 id="确认-Google-Play-国家-地区"><a href="#确认-Google-Play-国家-地区" class="headerlink" title="确认 Google Play 国家&#x2F;地区"></a>确认 Google Play 国家&#x2F;地区</h3><p>绑卡完成后，打开 Google Play 网页版，用 B 账户登录，在「付款和订阅」→「付款方式」中确认当前 Google Play 国家&#x2F;地区已经变成美国，并且可用付款方式是这张招行万事达卡。</p>
+<p>Google Play 的地区完全由付款资料决定，与账户注册地无关，所以普通 Google 账户把付款资料改成美国后，Play 也会切到美国区。需要注意的是：</p>
+<ul>
+<li>付款资料国家&#x2F;地区切换后可能需要等待一段时间才生效；</li>
+<li>Google 对更改付款资料国家&#x2F;地区有限制（通常 12 个月内只能更改一次），切换前请确认清楚；</li>
+<li>切换到美国区后，账户余额无法跨区使用，之前其他区购买的应用也可能会受到影响。</li>
+</ul>
+<p>在手机上也可以查看当前 Play 商店的国家&#x2F;地区：打开 Google Play → 点击头像 →「设置」→「常规」→「账号和设备偏好设置」，看到「国家&#x2F;地区和个人资料」显示为美国，就说明已经切换成功。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/2026/12/21/%E9%80%9A%E8%BF%87-Google-Play-%E8%AE%A2%E9%98%85-ChatGPT-Plus%EF%BC%9A%E6%8B%9B%E8%A1%8C%E4%B8%87%E4%BA%8B%E8%BE%BE%E5%8D%A1%E7%BB%91%E5%AE%9A%E4%B8%8E%E5%AE%89%E8%A3%85%E8%B4%A6%E6%88%B7%E9%81%BF%E5%9D%91/Play%E5%95%86%E5%BA%97-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E8%AE%BE%E7%BD%AE.jpg" alt="Google Play 账号和设备偏好设置中显示国家&#x2F;地区为美国"></p>
+<hr>
+<h2 id="五、关键步骤：用电脑网页把-ChatGPT-安装到手机"><a href="#五、关键步骤：用电脑网页把-ChatGPT-安装到手机" class="headerlink" title="五、关键步骤：用电脑网页把 ChatGPT 安装到手机"></a>五、关键步骤：用电脑网页把 ChatGPT 安装到手机</h2><p>这是全文最重要的一步。</p>
+<ol>
+<li>在<strong>电脑浏览器</strong>中打开 <a target="_blank" rel="noopener" href="https://play.google.com/">play.google.com</a>，<strong>登录 B 账户</strong>；</li>
+<li>搜索 <strong>ChatGPT</strong>（开发者应为 OpenAI）；</li>
+<li>点击「安装」按钮，在弹出的设备列表中选择你的手机，点击确认；</li>
+<li>手机会收到安装推送，自动开始下载安装（手机需联网并已登录 Google 服务）。</li>
+</ol>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/2026/12/21/%E9%80%9A%E8%BF%87-Google-Play-%E8%AE%A2%E9%98%85-ChatGPT-Plus%EF%BC%9A%E6%8B%9B%E8%A1%8C%E4%B8%87%E4%BA%8B%E8%BE%BE%E5%8D%A1%E7%BB%91%E5%AE%9A%E4%B8%8E%E5%AE%89%E8%A3%85%E8%B4%A6%E6%88%B7%E9%81%BF%E5%9D%91/Play%E7%BD%91%E9%A1%B5%E7%AB%AF-%E9%80%89%E6%8B%A9%E8%AE%BE%E5%A4%87%E5%AE%89%E8%A3%85.png" alt="Google Play 网页端远程安装 ChatGPT：选择设备后点击安装"></p>
+<h3 id="注意事项"><a href="#注意事项" class="headerlink" title="注意事项"></a>注意事项</h3><ul>
+<li><strong>不要在手机 Play 商店里直接搜索安装 ChatGPT</strong>，否则它会绑定手机 Play 当前登录的账户；</li>
+<li>如果手机上已经安装过 ChatGPT：<ol>
+<li>先在手机上<strong>卸载</strong> ChatGPT；</li>
+<li>打开手机 Play 商店，切换到其他无关账户或直接清除 Play 商店数据，避免缓存记住旧安装账户；</li>
+<li>再按上面的方法，用电脑浏览器登录 B 账户远程推送安装；</li>
+</ol>
+</li>
+<li>安装完成后，可以在手机 Play 商店中切换到 B 账户查看「管理应用和设备」，确认 ChatGPT 显示在 B 账户的设备列表中。</li>
+</ul>
+<hr>
+<h2 id="六、在手机-ChatGPT-App-内订阅-Plus"><a href="#六、在手机-ChatGPT-App-内订阅-Plus" class="headerlink" title="六、在手机 ChatGPT App 内订阅 Plus"></a>六、在手机 ChatGPT App 内订阅 Plus</h2><ol>
+<li>打开手机上刚安装的 ChatGPT App；</li>
+<li>登录你的 <strong>OpenAI 账户</strong>（邮箱注册的那个，与 Google 账户没有关系）；</li>
+<li>进入设置 → 订阅 &#x2F; Upgrade to Plus；</li>
+<li>选择以 Google Play 方式订阅；</li>
+<li>此时会弹出 Google Play 的结算窗口，核对三项：<ul>
+<li>结算账户是 <strong>B 账户</strong>；</li>
+<li>付款方式是 <strong>招行万事达卡</strong>；</li>
+<li>金额为美元，且没有额外的州销售税；</li>
+</ul>
+</li>
+<li>确认付款，按提示完成银行验证（短信 &#x2F; 3DS &#x2F; 掌上生活确认）；</li>
+<li>提示订阅成功后，ChatGPT 设置页会显示 Plus 已生效。</li>
+</ol>
+<hr>
+<h2 id="七、常见问题排查"><a href="#七、常见问题排查" class="headerlink" title="七、常见问题排查"></a>七、常见问题排查</h2><h3 id="1-结算窗口弹出的不是-B-账户"><a href="#1-结算窗口弹出的不是-B-账户" class="headerlink" title="1. 结算窗口弹出的不是 B 账户"></a>1. 结算窗口弹出的不是 B 账户</h3><p>说明 ChatGPT 是之前用别的账户安装的。按第五节的注意事项卸载，再用 B 账户通过网页远程重装即可。</p>
+<h3 id="2-绑定招行卡失败或扣款失败"><a href="#2-绑定招行卡失败或扣款失败" class="headerlink" title="2. 绑定招行卡失败或扣款失败"></a>2. 绑定招行卡失败或扣款失败</h3><ul>
+<li>检查掌上生活里境外线上支付是否开启、额度是否足够；</li>
+<li>确认卡号、有效期、CVV、持卡人姓名拼音填写正确；</li>
+<li>账单地址尽量填写真实有效的美国地址，州、城市、邮编要匹配；</li>
+<li>暂时关闭代理 &#x2F; VPN 或换一个稳定网络再试，网络环境频繁变动可能触发 Google 风控；</li>
+<li>如果多次失败，等待一段时间再尝试，避免短时间重复提交。</li>
+</ul>
+<h3 id="3-手机上找不到安装推送"><a href="#3-手机上找不到安装推送" class="headerlink" title="3. 手机上找不到安装推送"></a>3. 手机上找不到安装推送</h3><p>确认手机已登录 Google 服务、能正常访问 Google Play，并且电脑网页上选择的设备确实是当前这部手机。</p>
+<h3 id="4-如何取消订阅"><a href="#4-如何取消订阅" class="headerlink" title="4. 如何取消订阅"></a>4. 如何取消订阅</h3><p>订阅管理在 Google Play 中：打开手机 Play 商店 → 点击头像 →「付款和订阅」→「订阅」，找到 ChatGPT 取消即可。取消后当前计费周期结束前仍可使用 Plus。</p>
+<h3 id="5-App-内订阅和网页订阅的关系"><a href="#5-App-内订阅和网页订阅的关系" class="headerlink" title="5. App 内订阅和网页订阅的关系"></a>5. App 内订阅和网页订阅的关系</h3><p>两者是分开的：App 内订阅走 Google Play，扣款和续费都在 Google Play 管理；网页端订阅走 OpenAI 自己的支付渠道。在哪边订阅就在哪边管理，不要重复订阅。</p>
+<hr>
+<h2 id="八、总结"><a href="#八、总结" class="headerlink" title="八、总结"></a>八、总结</h2><p>整个流程其实不复杂，关键就一句话：</p>
+<blockquote>
+<p><strong>想用哪个 Google 账户付款，就用哪个账户在电脑网页上把 ChatGPT 推送到手机；手机上 Play 商店当前登录的是哪个账户并不重要。</strong></p>
+</blockquote>
+<p>另外，Google 账户不需要是美区账号，付款资料设为美国才决定 Play 走美区结算。理清这两点后，剩下的就是绑卡、填写免税州付款资料、在 App 内完成订阅这些常规操作。本文仅为个人操作记录，Google Play、OpenAI 的界面和政策可能会随时调整，请以实际页面为准，并确保填写的信息真实有效。</p>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://forgetl.github.io">MT</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://forgetl.github.io/2026/12/21/%E9%80%9A%E8%BF%87-Google-Play-%E8%AE%A2%E9%98%85-ChatGPT-Plus%EF%BC%9A%E6%8B%9B%E8%A1%8C%E4%B8%87%E4%BA%8B%E8%BE%BE%E5%8D%A1%E7%BB%91%E5%AE%9A%E4%B8%8E%E5%AE%89%E8%A3%85%E8%B4%A6%E6%88%B7%E9%81%BF%E5%9D%91/">https://forgetl.github.io/2026/12/21/%E9%80%9A%E8%BF%87-Google-Play-%E8%AE%A2%E9%98%85-ChatGPT-Plus%EF%BC%9A%E6%8B%9B%E8%A1%8C%E4%B8%87%E4%BA%8B%E8%BE%BE%E5%8D%A1%E7%BB%91%E5%AE%9A%E4%B8%8E%E5%AE%89%E8%A3%85%E8%B4%A6%E6%88%B7%E9%81%BF%E5%9D%91/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://forgetl.github.io" target="_blank">风起微光里</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/%E8%B8%A9%E5%9D%91%E8%AE%B0%E5%BD%95/">踩坑记录</a><a class="post-meta__tags" href="/tags/Google-Play/">Google Play</a><a class="post-meta__tags" href="/tags/ChatGPT/">ChatGPT</a><a class="post-meta__tags" href="/tags/GPT-Plus/">GPT Plus</a><a class="post-meta__tags" href="/tags/%E6%8B%9B%E5%95%86%E9%93%B6%E8%A1%8C/">招商银行</a><a class="post-meta__tags" href="/tags/%E4%B8%87%E4%BA%8B%E8%BE%BE%E5%8D%A1/">万事达卡</a><a class="post-meta__tags" href="/tags/%E8%AE%A2%E9%98%85/">订阅</a></div><div class="post-share"><div class="social-share" data-image="/images/myavator.jpg" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related full-width" href="/2026/05/05/ESP32%E4%BB%8E%E7%82%B9%E7%81%AF%E5%88%B0%E4%B8%8A%E4%BA%91/" title="ESP32从点灯到上云"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">ESP32从点灯到上云</div></div><div class="info-2"><div class="info-item-1">用 ESP32-S3 从 FastLED 点灯起步，逐步实现 WebServer 局域网控制、WebSocket 隧道穿透内网，以及基于 MQTT 的华为云 IoTDA 接入。</div></div></div></a></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><a class="pagination-related" href="/2025/08/05/pico2/" title="Pico 2 锁板问题原因分析与解决方案"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2025-08-05</div><div class="info-item-2">Pico 2 锁板问题原因分析与解决方案</div></div><div class="info-2"><div class="info-item-1">分析 Pico 2 在 MicroPython 下因多线程与 main.py 自启动而无法连接 Thonny 的锁板问题，并给出用 flash_nuke.uf2 清空 Flash 的恢复步骤与预防建议。</div></div></div></a><a class="pagination-related" href="/2026/02/01/%E5%AE%B6%E7%94%A8-IPv6-%E9%85%8D%E7%BD%AE%E5%8F%8A%E9%81%BF%E5%9D%91%E6%8C%87%E5%8D%97/" title="家用 IPv6 配置及避坑指南 (非完整操作，仅个人使用时碰到的情况)"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-02-01</div><div class="info-item-2">家用 IPv6 配置及避坑指南 (非完整操作，仅个人使用时碰到的情况)</div></div><div class="info-2"><div class="info-item-1">记录家庭宽带 IPv6 从环境检测、路由器前缀授权（PD）、防火墙放行，到前缀变动处理与 ddns-go、dynv6 动态域名解析的实操和踩坑。</div></div></div></a><a class="pagination-related" href="/2026/01/26/%E6%97%A7%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%94%B9ubuntu-server/" title="旧计算机改ubuntu-server"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-01-26</div><div class="info-item-2">旧计算机改ubuntu-server</div></div><div class="info-2"><div class="info-item-1">记录把闲置旧笔记本改造成 Ubuntu Server 24.04 的过程：BIOS 设置、安装分区、无线网卡解锁与合盖不休眠的电源管理配置。</div></div></div></a></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/images/myavator.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">MT</div><div class="author-info-description"></div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">6</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">35</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">9</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/forgetl"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/forgetl" target="_blank" title="Github"><i class="fab fa-github" style="color: #24292e;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content"><div style="padding: 1em; background: linear-gradient(to right, #ffeaa7, #fab1a0); border-radius: 10px; color: #2d3436; font-family: 'Helvetica Neue', sans-serif;">
+  <h3 style="margin-top: 0;">🌇 我的生涯一片无悔</h3>
+  <p style="font-size: 1.1em; line-height: 1.6em;">我想起那天夕阳下的奔跑，那是我逝去的青春 🏃‍♂️☀️</p>
+</div>
+</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E9%80%9A%E8%BF%87-Google-Play-%E8%AE%A2%E9%98%85-ChatGPT-Plus%EF%BC%9A%E6%8B%9B%E8%A1%8C%E4%B8%87%E4%BA%8B%E8%BE%BE%E5%8D%A1%E7%BB%91%E5%AE%9A%E4%B8%8E%E5%AE%89%E8%A3%85%E8%B4%A6%E6%88%B7%E9%81%BF%E5%9D%91"><span class="toc-number">1.</span> <span class="toc-text">通过 Google Play 订阅 ChatGPT Plus：招行万事达卡绑定与安装账户避坑</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E6%95%B4%E4%BD%93%E6%80%9D%E8%B7%AF"><span class="toc-number">1.1.</span> <span class="toc-text">一、整体思路</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E5%85%88%E7%90%86%E8%A7%A3%E9%82%A3%E4%B8%AA%E5%9D%91%EF%BC%9A%E5%86%85%E8%B4%AD%E6%89%A3%E6%AC%BE%E8%AE%A4%E7%9A%84%E6%98%AF%E3%80%8C%E5%AE%89%E8%A3%85%E8%B4%A6%E6%88%B7%E3%80%8D"><span class="toc-number">1.2.</span> <span class="toc-text">二、先理解那个坑：内购扣款认的是「安装账户」</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C"><span class="toc-number">1.3.</span> <span class="toc-text">三、准备工作</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%E6%8B%9B%E8%A1%8C%E5%8D%A1%E7%9A%84%E5%89%8D%E7%BD%AE%E8%AE%BE%E7%BD%AE"><span class="toc-number">1.3.1.</span> <span class="toc-text">1. 招行卡的前置设置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-%E7%BE%8E%E5%9B%BD%E5%85%8D%E7%A8%8E%E5%B7%9E%E7%9A%84%E9%80%89%E6%8B%A9"><span class="toc-number">1.3.2.</span> <span class="toc-text">2. 美国免税州的选择</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E7%BB%91%E5%AE%9A-Google-Play-%E4%B8%8E%E6%8B%9B%E5%95%86%E4%B8%87%E4%BA%8B%E8%BE%BE%E5%8D%A1"><span class="toc-number">1.4.</span> <span class="toc-text">四、绑定 Google Play 与招商万事达卡</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%A1%AE%E8%AE%A4-Google-Play-%E5%9B%BD%E5%AE%B6-%E5%9C%B0%E5%8C%BA"><span class="toc-number">1.4.1.</span> <span class="toc-text">确认 Google Play 国家&#x2F;地区</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E5%85%B3%E9%94%AE%E6%AD%A5%E9%AA%A4%EF%BC%9A%E7%94%A8%E7%94%B5%E8%84%91%E7%BD%91%E9%A1%B5%E6%8A%8A-ChatGPT-%E5%AE%89%E8%A3%85%E5%88%B0%E6%89%8B%E6%9C%BA"><span class="toc-number">1.5.</span> <span class="toc-text">五、关键步骤：用电脑网页把 ChatGPT 安装到手机</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9"><span class="toc-number">1.5.1.</span> <span class="toc-text">注意事项</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AD%E3%80%81%E5%9C%A8%E6%89%8B%E6%9C%BA-ChatGPT-App-%E5%86%85%E8%AE%A2%E9%98%85-Plus"><span class="toc-number">1.6.</span> <span class="toc-text">六、在手机 ChatGPT App 内订阅 Plus</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%83%E3%80%81%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E6%8E%92%E6%9F%A5"><span class="toc-number">1.7.</span> <span class="toc-text">七、常见问题排查</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%E7%BB%93%E7%AE%97%E7%AA%97%E5%8F%A3%E5%BC%B9%E5%87%BA%E7%9A%84%E4%B8%8D%E6%98%AF-B-%E8%B4%A6%E6%88%B7"><span class="toc-number">1.7.1.</span> <span class="toc-text">1. 结算窗口弹出的不是 B 账户</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-%E7%BB%91%E5%AE%9A%E6%8B%9B%E8%A1%8C%E5%8D%A1%E5%A4%B1%E8%B4%A5%E6%88%96%E6%89%A3%E6%AC%BE%E5%A4%B1%E8%B4%A5"><span class="toc-number">1.7.2.</span> <span class="toc-text">2. 绑定招行卡失败或扣款失败</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-%E6%89%8B%E6%9C%BA%E4%B8%8A%E6%89%BE%E4%B8%8D%E5%88%B0%E5%AE%89%E8%A3%85%E6%8E%A8%E9%80%81"><span class="toc-number">1.7.3.</span> <span class="toc-text">3. 手机上找不到安装推送</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-%E5%A6%82%E4%BD%95%E5%8F%96%E6%B6%88%E8%AE%A2%E9%98%85"><span class="toc-number">1.7.4.</span> <span class="toc-text">4. 如何取消订阅</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-App-%E5%86%85%E8%AE%A2%E9%98%85%E5%92%8C%E7%BD%91%E9%A1%B5%E8%AE%A2%E9%98%85%E7%9A%84%E5%85%B3%E7%B3%BB"><span class="toc-number">1.7.5.</span> <span class="toc-text">5. App 内订阅和网页订阅的关系</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AB%E3%80%81%E6%80%BB%E7%BB%93"><span class="toc-number">1.8.</span> <span class="toc-text">八、总结</span></a></li></ol></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/21/%E9%80%9A%E8%BF%87-Google-Play-%E8%AE%A2%E9%98%85-ChatGPT-Plus%EF%BC%9A%E6%8B%9B%E8%A1%8C%E4%B8%87%E4%BA%8B%E8%BE%BE%E5%8D%A1%E7%BB%91%E5%AE%9A%E4%B8%8E%E5%AE%89%E8%A3%85%E8%B4%A6%E6%88%B7%E9%81%BF%E5%9D%91/" title="通过 Google Play 订阅 ChatGPT Plus：招行万事达卡绑定与安装账户避坑">通过 Google Play 订阅 ChatGPT Plus：招行万事达卡绑定与安装账户避坑</a><time datetime="2026-12-21T08:43:29.000Z" title="发表于 2026-12-21 16:43:29">2026-12-21</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/05/05/ESP32%E4%BB%8E%E7%82%B9%E7%81%AF%E5%88%B0%E4%B8%8A%E4%BA%91/" title="ESP32从点灯到上云">ESP32从点灯到上云</a><time datetime="2026-05-05T06:24:39.000Z" title="发表于 2026-05-05 14:24:39">2026-05-05</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/02/01/%E5%AE%B6%E7%94%A8-IPv6-%E9%85%8D%E7%BD%AE%E5%8F%8A%E9%81%BF%E5%9D%91%E6%8C%87%E5%8D%97/" title="家用 IPv6 配置及避坑指南 (非完整操作，仅个人使用时碰到的情况)">家用 IPv6 配置及避坑指南 (非完整操作，仅个人使用时碰到的情况)</a><time datetime="2026-02-01T13:12:34.000Z" title="发表于 2026-02-01 21:12:34">2026-02-01</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/01/26/%E6%97%A7%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%94%B9ubuntu-server/" title="旧计算机改ubuntu-server">旧计算机改ubuntu-server</a><time datetime="2026-01-26T06:38:22.000Z" title="发表于 2026-01-26 14:38:22">2026-01-26</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2025/08/12/zip-plaintext-attack/" title="破解 ZipCrypto 加密——bkcrack 明文攻击介绍">破解 ZipCrypto 加密——bkcrack 明文攻击介绍</a><time datetime="2025-08-12T05:09:03.000Z" title="发表于 2025-08-12 13:09:03">2025-08-12</time></div></div></div></div></div></div></main><footer id="footer" style="background: linear-gradient(to right, #23D4AC, #23B3CA);"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By MT</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 7.3.0</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.4.3</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.umd.min.js"></script><script src="https://cdn.jsdelivr.net/npm/instant.page/instantpage.min.js" type="module"></script><script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload/dist/lazyload.iife.min.js"></script><script src="https://cdn.jsdelivr.net/npm/node-snackbar/dist/snackbar.min.js"></script><div class="js-pjax"></div><script async src="https://finicounter.eu.org/finicounter.js"></script><script src="/js/finicounter-init.js"></script><script defer="defer" id="fluttering_ribbon" mobile="false" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/canvas-fluttering-ribbon.min.js"></script><script id="click-heart" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/click-heart.min.js" async="async" mobile="false"></script><script src="https://cdn.jsdelivr.net/npm/pjax/pjax.min.js"></script><script>(() => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => fn())
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || item.innerHTML || ""
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    if (e.request.status === 404) {
+      const usePjax = true
+      false
+        ? (usePjax ? pjax.loadUrl('/404.html') : window.location.href = '/404.html')
+        : window.location.href = e.request.responseURL
+    }
+  })
+})()</script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索内容" type="text"/></div></div><hr/><div id="local-search-results"></div><div id="local-search-stats-wrap"></div></div></div><div id="search-mask"></div><script src="/js/search/local-search.js"></script></div></div></body></html>
